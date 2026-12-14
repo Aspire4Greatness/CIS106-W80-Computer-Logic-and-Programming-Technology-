@@ -1,0 +1,10 @@
+Quantity:                     20
+Price:                    $20.00
+Discount amount:         $200.00
+Discounted price:        $200.00
+
+Quantity:                     20
+Price:                    $20.00
+Discount amount:         $200.00
+Discounted price:        $200.00
+
